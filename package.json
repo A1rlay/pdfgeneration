@@ -2,6 +2,7 @@
   "name": "pdfgeneration",
   "version": "0.1.0",
   "private": true,
+	"type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,7 +10,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "docxtemplater": "^3.68.1",
     "next": "16.1.6",
+    "pizzip": "^3.2.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
